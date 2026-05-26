@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary">
+  <sys_dictionary action="INSERT_OR_UPDATE" element="" table="x_1812436_dots_e_0_checklist">
+    <sys_id>2fa36643c6834fe5b330fa2d8b950613</sys_id>
+    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
+    <sys_update_name>sys_dictionary_x_1812436_dots_e_0_checklist_null</sys_update_name>
+    <active>true</active>
+    <attributes/>
+    <audit>false</audit>
+    <element/>
+    <internal_type>collection</internal_type>
+    <name>x_1812436_dots_e_0_checklist</name>
+    <read_only>false</read_only>
+    <text_index>false</text_index>
+  </sys_dictionary>
+</record_update>

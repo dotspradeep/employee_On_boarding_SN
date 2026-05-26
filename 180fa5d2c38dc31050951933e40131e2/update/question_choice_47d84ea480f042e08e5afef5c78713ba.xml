@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+  <question_choice action="INSERT_OR_UPDATE">
+    <sys_id>47d84ea480f042e08e5afef5c78713ba</sys_id>
+    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
+    <sys_update_name>question_choice_47d84ea480f042e08e5afef5c78713ba</sys_update_name>
+    <inactive>false</inactive>
+    <order>2</order>
+    <question cat_item="ca12d68f253d4ab297572ee13a1a2211" name="department" variable_set="NULL">45deda15eea94e569fc353f5ae2bee0d</question>
+    <text>Marketing</text>
+    <value>marketing</value>
+  </question_choice>
+</record_update>

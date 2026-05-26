@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+  <sys_user_role_contains action="INSERT_OR_UPDATE">
+    <sys_id>87007b46568a414b9e0d06a717aebbb9</sys_id>
+    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
+    <sys_update_name>sys_user_role_contains_87007b46568a414b9e0d06a717aebbb9</sys_update_name>
+    <contains name="x_1812436_dots_e_0.hr_manager">298fe1859c63469cb964205c392e2ef4</contains>
+    <role name="x_1812436_dots_e_0.hr_admin">2ab4748699b648a7947e5be0b476955c</role>
+  </sys_user_role_contains>
+</record_update>

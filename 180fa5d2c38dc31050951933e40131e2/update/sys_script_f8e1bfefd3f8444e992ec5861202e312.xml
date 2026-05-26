@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script">
+  <sys_script action="INSERT_OR_UPDATE">
+    <sys_id>f8e1bfefd3f8444e992ec5861202e312</sys_id>
+    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
+    <sys_update_name>sys_script_f8e1bfefd3f8444e992ec5861202e312</sys_update_name>
+    <abort_action>false</abort_action>
+    <access>package_private</access>
+    <action_delete>false</action_delete>
+    <action_insert>true</action_insert>
+    <action_query>false</action_query>
+    <action_update>false</action_update>
+    <active>true</active>
+    <add_message>false</add_message>
+    <advanced>true</advanced>
+    <change_fields>false</change_fields>
+    <client_callable>false</client_callable>
+    <collection>x_1812436_dots_e_0_new_hire</collection>
+    <condition/>
+    <description>Automatically creates onboarding tasks from active checklists when a new hire record is inserted</description>
+    <execute_function>false</execute_function>
+    <filter_condition/>
+    <is_rest>false</is_rest>
+    <message/>
+    <name>Auto Assign Onboarding Tasks</name>
+    <order>100</order>
+    <priority>100</priority>
+    <rest_method/>
+    <rest_method_text/>
+    <rest_service/>
+    <rest_service_text/>
+    <rest_variables/>
+    <role_conditions/>
+    <script><![CDATA[
+(function executeRule(current, previous) {
+  var department = current.getValue("department");
+  var checklistGR = new GlideRecord("x_1812436_dots_e_0_checklist");
+  checklistGR.addQuery("active", true);
+  if (department) {
+    var qc = checklistGR.addQuery("department", department);
+    qc.addOrCondition("department", "");
+  }
+  checklistGR.query();
+
+  var taskOrder = 100;
+  while (checklistGR.next()) {
+    var taskGR = new GlideRecord("x_1812436_dots_e_0_task");
+    taskGR.initialize();
+    taskGR.setValue("name", checklistGR.getValue("name"));
+    taskGR.setValue("description", checklistGR.getValue("description"));
+    taskGR.setValue("new_hire", current.getUniqueValue());
+    taskGR.setValue("checklist", checklistGR.getUniqueValue());
+    taskGR.setValue("status", "pending");
+    taskGR.setValue("order", taskOrder.toString());
+    var buddy = current.getValue("onboarding_buddy");
+    if (buddy) {
+      taskGR.setValue("assigned_to", buddy);
+    }
+    taskGR.insert();
+    taskOrder += 100;
+  }
+
+  if (taskOrder > 100) {
+    current.setValue("status", "in_progress");
+    current.update();
+  }
+  gs.info("Onboarding tasks created for new hire: " + current.getValue("employee_name"));
+})(current, previous);
+]]></script>
+    <sys_policy/>
+    <template/>
+    <when>after</when>
+  </sys_script>
+</record_update>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+  <sys_user_role action="INSERT_OR_UPDATE">
+    <sys_id>298fe1859c63469cb964205c392e2ef4</sys_id>
+    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
+    <sys_update_name>sys_user_role_298fe1859c63469cb964205c392e2ef4</sys_update_name>
+    <assignable_by/>
+    <can_delegate>true</can_delegate>
+    <description>HR Manager with full access to manage the onboarding process</description>
+    <elevated_privilege>false</elevated_privilege>
+    <grantable>true</grantable>
+    <name>x_1812436_dots_e_0.hr_manager</name>
+    <scoped_admin>false</scoped_admin>
+    <suffix>hr_manager</suffix>
+  </sys_user_role>
+</record_update>

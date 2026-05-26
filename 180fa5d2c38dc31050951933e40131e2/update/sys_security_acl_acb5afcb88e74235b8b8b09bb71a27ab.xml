@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+  <sys_security_acl action="INSERT_OR_UPDATE">
+    <sys_id>acb5afcb88e74235b8b8b09bb71a27ab</sys_id>
+    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
+    <sys_update_name>sys_security_acl_acb5afcb88e74235b8b8b09bb71a27ab</sys_update_name>
+    <active>true</active>
+    <admin_overrides>true</admin_overrides>
+    <advanced>false</advanced>
+    <applies_to/>
+    <condition/>
+    <decision_type>allow</decision_type>
+    <description/>
+    <local_or_existing>Local</local_or_existing>
+    <name>x_1812436_dots_e_0_checklist</name>
+    <operation>read</operation>
+    <script/>
+    <security_attribute/>
+    <sys_policy/>
+    <type>record</type>
+  </sys_security_acl>
+</record_update>

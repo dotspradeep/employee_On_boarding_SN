@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="status" table="x_1812436_dots_e_0_task">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>882c40c437dc4ccbbcaa7c8d3341d89c</sys_id>
+      <name>x_1812436_dots_e_0_task</name>
+      <element>status</element>
+      <label>Pending</label>
+      <value>pending</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>36728ee65fb34917b41433efc8782b8e</sys_id>
+      <name>x_1812436_dots_e_0_task</name>
+      <element>status</element>
+      <label>In Progress</label>
+      <value>in_progress</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>6e24c0d21c614130a7cc168a32b85fa1</sys_id>
+      <name>x_1812436_dots_e_0_task</name>
+      <element>status</element>
+      <label>Completed</label>
+      <value>completed</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>2c5cec024b77407f9590a10f322ec88c</sys_id>
+      <name>x_1812436_dots_e_0_task</name>
+      <element>status</element>
+      <label>Skipped</label>
+      <value>skipped</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>85c300fbc96c41d48ef437e5998c04b0</sys_id>
+      <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
+      <name>x_1812436_dots_e_0_task</name>
+      <element>status</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>
