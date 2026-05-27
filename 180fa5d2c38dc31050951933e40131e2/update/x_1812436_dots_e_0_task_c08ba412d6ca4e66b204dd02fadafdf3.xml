@@ -3,6 +3,7 @@
     <sys_id>c08ba412d6ca4e66b204dd02fadafdf3</sys_id>
     <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
     <sys_update_name>x_1812436_dots_e_0_task_c08ba412d6ca4e66b204dd02fadafdf3</sys_update_name>
+    <checklist>f67b480d31164b11a74be6a6830fd550</checklist>
     <description>Provision email, Slack, and collaboration tool access</description>
     <due_date>2025-02-03</due_date>
     <name>Create email and Slack accounts</name>
