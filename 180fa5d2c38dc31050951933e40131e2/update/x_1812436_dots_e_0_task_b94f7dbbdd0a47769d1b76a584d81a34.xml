@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_1812436_dots_e_0_task">
+  <x_1812436_dots_e_0_task action="INSERT_OR_UPDATE">
+    <sys_id>b94f7dbbdd0a47769d1b76a584d81a34</sys_id>
+    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
+    <sys_update_name>x_1812436_dots_e_0_task_b94f7dbbdd0a47769d1b76a584d81a34</sys_update_name>
+    <description>Spend two days shadowing a senior team member</description>
+    <due_date>2025-01-31</due_date>
+    <name>Shadow senior HR partner</name>
+    <new_hire>331fe287552c4f5caec63795ee259573</new_hire>
+    <notes>Paired with Sarah from the benefits team</notes>
+    <order>300</order>
+    <status>completed</status>
+  </x_1812436_dots_e_0_task>
+</record_update>

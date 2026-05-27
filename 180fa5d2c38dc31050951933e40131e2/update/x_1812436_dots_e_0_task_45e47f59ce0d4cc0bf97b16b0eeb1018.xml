@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_1812436_dots_e_0_task">
+  <x_1812436_dots_e_0_task action="INSERT_OR_UPDATE">
+    <sys_id>45e47f59ce0d4cc0bf97b16b0eeb1018</sys_id>
+    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
+    <sys_update_name>x_1812436_dots_e_0_task_45e47f59ce0d4cc0bf97b16b0eeb1018</sys_update_name>
+    <description>Provision access to analytics dashboards, CMS, and design tools</description>
+    <due_date>2025-02-10</due_date>
+    <name>Grant marketing tools access</name>
+    <new_hire>82dda637450c41f394f8d6ee7b08f4b6</new_hire>
+    <notes>Requires manager approval first</notes>
+    <order>300</order>
+    <status>pending</status>
+  </x_1812436_dots_e_0_task>
+</record_update>

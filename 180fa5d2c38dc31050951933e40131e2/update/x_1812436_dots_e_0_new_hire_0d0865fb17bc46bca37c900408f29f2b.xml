@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_1812436_dots_e_0_new_hire">
+  <x_1812436_dots_e_0_new_hire action="INSERT_OR_UPDATE">
+    <sys_id>0d0865fb17bc46bca37c900408f29f2b</sys_id>
+    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
+    <sys_update_name>x_1812436_dots_e_0_new_hire_0d0865fb17bc46bca37c900408f29f2b</sys_update_name>
+    <department>Engineering</department>
+    <email>alice.johnson@example.com</email>
+    <employee_name>Alice Johnson</employee_name>
+    <notes>Joining the platform team</notes>
+    <start_date>2025-02-03</start_date>
+    <status>in_progress</status>
+  </x_1812436_dots_e_0_new_hire>
+</record_update>
