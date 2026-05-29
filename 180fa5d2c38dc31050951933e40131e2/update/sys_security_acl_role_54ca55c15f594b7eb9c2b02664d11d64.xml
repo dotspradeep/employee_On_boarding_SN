@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
-  <sys_security_acl_role action="INSERT_OR_UPDATE">
-    <sys_id>54ca55c15f594b7eb9c2b02664d11d64</sys_id>
-    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
-    <sys_update_name>sys_security_acl_role_54ca55c15f594b7eb9c2b02664d11d64</sys_update_name>
-    <sys_security_acl>c0afd9e002a84a3ea16a9670803ed038</sys_security_acl>
-    <sys_user_role name="x_1812436_dots_e_0.hr_manager">298fe1859c63469cb964205c392e2ef4</sys_user_role>
-  </sys_security_acl_role>
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:16:00</sys_created_on>
+        <sys_id>54ca55c15f594b7eb9c2b02664d11d64</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1812436_dots_e_0_task.</sys_name>
+        <sys_package display_value="Dots Employee Onboarding" source="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_security_acl display_value="x_1812436_dots_e_0_task">c0afd9e002a84a3ea16a9670803ed038</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_54ca55c15f594b7eb9c2b02664d11d64</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 14:16:00</sys_updated_on>
+        <sys_user_role display_value="x_1812436_dots_e_0.hr_manager" name="x_1812436_dots_e_0.hr_manager">298fe1859c63469cb964205c392e2ef4</sys_user_role>
+    </sys_security_acl_role>
 </record_update>

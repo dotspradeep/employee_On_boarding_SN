@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="6bf765c243db43999dbf82bca81fd086" label="New Hire" name="x_1812436_dots_e_0_new_hire" type="collection">
+        <element label="Department" max_length="100" name="department" type="string"/>
+        <element default="0" label="Completion %" max_length="40" name="completion_percentage" read_only="true" read_only_option="instance_configured" type="integer"/>
+        <element label="Notes" max_length="4000" name="notes" type="string"/>
+        <element display="true" label="Employee Name" mandatory="true" max_length="100" name="employee_name" type="string"/>
+        <element label="Onboarding Buddy" max_length="32" name="onboarding_buddy" reference="sys_user" type="reference"/>
+        <element label="Manager" max_length="32" name="manager" reference="sys_user" type="reference"/>
+        <element choice="3" default="not_started" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Not Started" sequence="0" value="not_started"/>
+                <element inactive_on_update="false" label="Completed" sequence="2" value="completed"/>
+                <element inactive_on_update="false" label="On Hold" sequence="3" value="on_hold"/>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="in_progress"/>
+            </choice>
+        </element>
+        <element label="Start Date" mandatory="true" max_length="40" name="start_date" type="glide_date"/>
+        <element label="Email" mandatory="true" max_length="100" name="email" type="string"/>
+        <index name="index">
+            <element name="manager"/>
+        </index>
+        <index name="index2">
+            <element name="onboarding_buddy"/>
+        </index>
+    </element>
+</database>

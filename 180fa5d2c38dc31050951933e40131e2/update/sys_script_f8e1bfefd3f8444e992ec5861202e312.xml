@@ -1,36 +1,33 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script">
-  <sys_script action="INSERT_OR_UPDATE">
-    <sys_id>f8e1bfefd3f8444e992ec5861202e312</sys_id>
-    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
-    <sys_update_name>sys_script_f8e1bfefd3f8444e992ec5861202e312</sys_update_name>
-    <abort_action>false</abort_action>
-    <access>package_private</access>
-    <action_delete>false</action_delete>
-    <action_insert>true</action_insert>
-    <action_query>false</action_query>
-    <action_update>false</action_update>
-    <active>true</active>
-    <add_message>false</add_message>
-    <advanced>true</advanced>
-    <change_fields>false</change_fields>
-    <client_callable>false</client_callable>
-    <collection>x_1812436_dots_e_0_new_hire</collection>
-    <condition/>
-    <description>Automatically creates onboarding tasks from active checklists when a new hire record is inserted</description>
-    <execute_function>false</execute_function>
-    <filter_condition/>
-    <is_rest>false</is_rest>
-    <message/>
-    <name>Auto Assign Onboarding Tasks</name>
-    <order>100</order>
-    <priority>100</priority>
-    <rest_method/>
-    <rest_method_text/>
-    <rest_service/>
-    <rest_service_text/>
-    <rest_variables/>
-    <role_conditions/>
-    <script><![CDATA[
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1812436_dots_e_0_new_hire</collection>
+        <condition/>
+        <description>Automatically creates onboarding tasks from active checklists when a new hire record is inserted</description>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Auto Assign Onboarding Tasks</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[
 (function executeRule(current, previous) {
   var department = current.getValue("department");
   var checklistGR = new GlideRecord("x_1812436_dots_e_0_checklist");
@@ -66,8 +63,23 @@
   gs.info("Onboarding tasks created for new hire: " + current.getValue("employee_name"));
 })(current, previous);
 ]]></script>
-    <sys_policy/>
-    <template/>
-    <when>after</when>
-  </sys_script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:15:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f8e1bfefd3f8444e992ec5861202e312</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Auto Assign Onboarding Tasks</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Dots Employee Onboarding" source="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name>sys_script_f8e1bfefd3f8444e992ec5861202e312</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 14:15:59</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=f8e1bfefd3f8444e992ec5861202e312"/>
 </record_update>

@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
-  <sys_user_role_contains action="INSERT_OR_UPDATE">
-    <sys_id>51ef3322be6a4f2b81ec647c58f0a6a4</sys_id>
-    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
-    <sys_update_name>sys_user_role_contains_51ef3322be6a4f2b81ec647c58f0a6a4</sys_update_name>
-    <contains name="x_1812436_dots_e_0.onboarding_buddy">ef665b7fcabc44089d6ebdfb1c4653b8</contains>
-    <role name="x_1812436_dots_e_0.hr_admin">2ab4748699b648a7947e5be0b476955c</role>
-  </sys_user_role_contains>
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="x_1812436_dots_e_0.onboarding_buddy" name="x_1812436_dots_e_0.onboarding_buddy">ef665b7fcabc44089d6ebdfb1c4653b8</contains>
+        <role display_value="x_1812436_dots_e_0.hr_admin" name="x_1812436_dots_e_0.hr_admin">2ab4748699b648a7947e5be0b476955c</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:16:02</sys_created_on>
+        <sys_id>51ef3322be6a4f2b81ec647c58f0a6a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Dots Employee Onboarding" source="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name>sys_user_role_contains_51ef3322be6a4f2b81ec647c58f0a6a4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 14:16:02</sys_updated_on>
+    </sys_user_role_contains>
 </record_update>

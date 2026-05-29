@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="978219f92021416c86d670d9cfbed82a" label="Onboarding Checklist" name="x_1812436_dots_e_0_checklist" type="collection">
+        <element display="true" label="Checklist Name" mandatory="true" max_length="100" name="name" type="string"/>
+        <element label="Description" max_length="1000" name="description" type="string"/>
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <element label="Department" max_length="100" name="department" type="string"/>
+    </element>
+</database>

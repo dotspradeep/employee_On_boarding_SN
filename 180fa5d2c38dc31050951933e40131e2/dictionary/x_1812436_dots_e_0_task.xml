@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="cc574129f4e94fd28d1c88a9f0e2fe52" label="Onboarding Task" name="x_1812436_dots_e_0_task" type="collection">
+        <element choice="3" default="pending" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Skipped" sequence="3" value="skipped"/>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="in_progress"/>
+                <element inactive_on_update="false" label="Completed" sequence="2" value="completed"/>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+            </choice>
+        </element>
+        <element label="Assigned To" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element default="100" label="Order" max_length="40" name="order" type="integer"/>
+        <element label="Checklist" max_length="32" name="checklist" reference="x_1812436_dots_e_0_checklist" type="reference"/>
+        <element display="true" label="Task Name" mandatory="true" max_length="200" name="name" type="string"/>
+        <element label="Description" max_length="2000" name="description" type="string"/>
+        <element label="Due Date" max_length="40" name="due_date" type="glide_date"/>
+        <element label="Notes" max_length="2000" name="notes" type="string"/>
+        <element label="New Hire" mandatory="true" max_length="32" name="new_hire" reference="x_1812436_dots_e_0_new_hire" type="reference"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="checklist"/>
+        </index>
+        <index name="index3">
+            <element name="new_hire"/>
+        </index>
+    </element>
+</database>

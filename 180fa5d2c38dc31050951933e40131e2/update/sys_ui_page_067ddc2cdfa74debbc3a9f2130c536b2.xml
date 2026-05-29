@@ -1,45 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
-  <sys_ui_page action="INSERT_OR_UPDATE">
-    <sys_id>067ddc2cdfa74debbc3a9f2130c536b2</sys_id>
-    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
-    <sys_update_name>sys_ui_page_067ddc2cdfa74debbc3a9f2130c536b2</sys_update_name>
-    <name>dashboard</name>
-    <endpoint>x_1812436_dots_e_0_dashboard.do</endpoint>
-    <direct>true</direct>
-    <html>
-      <![CDATA[
-<!-- @fluent-import-html WARNING: This file was imported from the output of a static build. Modifications of any kind are likely to result in unintended behavior. In most cases, you should edit the source file of the HTML imported below. If you are absolutely certain you want to take control of this HTML, you can remove this comment to prevent the SDK from regenerating it. However, you will then be responsible for the management of this HTML in your Fluent file. -->
-<html class="-polaris">
-  <head>
-    <title>Onboarding Dashboard</title>
-    <!-- @sdk:now-ux-globals -->
-    <!-- Resolved from sdk:now-ux-globals tag at NowSDK build time to support earlier Glide releases -->
-    <script>window.NOW = {};
+    <sys_ui_page action="INSERT_OR_UPDATE">
+        <category/>
+        <client_script/>
+        <description/>
+        <direct>true</direct>
+        <endpoint>x_1812436_dots_e_0_dashboard.do</endpoint>
+        <html>
+      
+&lt;!-- @fluent-import-html WARNING: This file was imported from the output of a static build. Modifications of any kind are likely to result in unintended behavior. In most cases, you should edit the source file of the HTML imported below. If you are absolutely certain you want to take control of this HTML, you can remove this comment to prevent the SDK from regenerating it. However, you will then be responsible for the management of this HTML in your Fluent file. --&gt;
+&lt;html class="-polaris"&gt;
+  &lt;head&gt;
+    &lt;title&gt;Onboarding Dashboard&lt;/title&gt;
+    &lt;!-- @sdk:now-ux-globals --&gt;
+    &lt;!-- Resolved from sdk:now-ux-globals tag at NowSDK build time to support earlier Glide releases --&gt;
+    &lt;script&gt;window.NOW = {};
 window.NOW.user = {};
 window.NOW.batch_glide_ajax_requests = false;
 window.NOW.isUsingPolaris = true;
 window.NOW.exclude_dark_theme = "false";
-window.g_ck = "$[gs.getSession().getSessionToken() || gs.getSessionToken()]";</script>
-    <!-- Include ServiceNow's required scripts -->
-    <g:requires name="scripts/doctype/functions_bootstrap14.js"></g:requires>
-    <g:requires name="scripts/lib/prototype.js"></g:requires>
-    <g:requires name="scripts/classes/ajax/GlideURL.js"></g:requires>
-    <g:requires name="scripts/doctype/CustomEventManager.js"></g:requires>
-    <g:requires name="scripts/classes/ajax/GlideAjax.js"></g:requires>
-    <g:requires name="scripts/classes/GlideUser.js"></g:requires>
-    <g2:client_script type="user"></g2:client_script>
-    <link rel="preload" href="/uxasset/set-cache-buster/$[UxFrameworkScriptables.getFlushTimestamp()].js" as="script"></link>
-    <g:requires name="scripts/polaris_theme_refresh_observer.js"></g:requires>
-    <link data-source-id="glide-theme" id="polarisberg_theme_variables" rel="stylesheet" href="/$uxappimmutables.do?sysparm_request_type=ux_theme$[AMP]sysparm_app_sys_id=c86a62e2c7022010099a308dc7c26022$[AMP]uxpcb=$[sn_ui.PolarisUI.getThemeVariableCssCacheKey()]"></link>
-    <script type="module" src="/uxasset/externals/@devsnc/library-uxf/index.jsdbx"></script>
-    <!-- @sdk:now-ux-globals -->
-    <script type="text/javascript">//<![CDATA[
+window.g_ck = "$[gs.getSession().getSessionToken() || gs.getSessionToken()]";&lt;/script&gt;
+    &lt;!-- Include ServiceNow's required scripts --&gt;
+    &lt;g:requires name="scripts/doctype/functions_bootstrap14.js"&gt;&lt;/g:requires&gt;
+    &lt;g:requires name="scripts/lib/prototype.js"&gt;&lt;/g:requires&gt;
+    &lt;g:requires name="scripts/classes/ajax/GlideURL.js"&gt;&lt;/g:requires&gt;
+    &lt;g:requires name="scripts/doctype/CustomEventManager.js"&gt;&lt;/g:requires&gt;
+    &lt;g:requires name="scripts/classes/ajax/GlideAjax.js"&gt;&lt;/g:requires&gt;
+    &lt;g:requires name="scripts/classes/GlideUser.js"&gt;&lt;/g:requires&gt;
+    &lt;g2:client_script type="user"&gt;&lt;/g2:client_script&gt;
+    &lt;link rel="preload" href="/uxasset/set-cache-buster/$[UxFrameworkScriptables.getFlushTimestamp()].js" as="script"&gt;&lt;/link&gt;
+    &lt;g:requires name="scripts/polaris_theme_refresh_observer.js"&gt;&lt;/g:requires&gt;
+    &lt;link data-source-id="glide-theme" id="polarisberg_theme_variables" rel="stylesheet" href="/$uxappimmutables.do?sysparm_request_type=ux_theme$[AMP]sysparm_app_sys_id=c86a62e2c7022010099a308dc7c26022$[AMP]uxpcb=$[sn_ui.PolarisUI.getThemeVariableCssCacheKey()]"&gt;&lt;/link&gt;
+    &lt;script type="module" src="/uxasset/externals/@devsnc/library-uxf/index.jsdbx"&gt;&lt;/script&gt;
+    &lt;!-- @sdk:now-ux-globals --&gt;
+    &lt;script type="text/javascript"&gt;//&lt;![CDATA[
       (function () {
         var testWorks = (function () {
           try {
             var result = Array.from(new Set([1, 2]));
             return (
-              Array.isArray(result) && result.length === 2 && result[0] === 1
+              Array.isArray(result) &amp;&amp; result.length === 2 &amp;&amp; result[0] === 1
             );
           } catch (e) {
             return false;
@@ -78,7 +77,7 @@ window.g_ck = "$[gs.getSession().getSessionToken() || gs.getSessionToken()]";</s
             Number.MAX_SAFE_INTEGER
           );
           var result = new C(len);
-          for (var k = 0; k < len; k++) {
+          for (var k = 0; k &lt; len; k++) {
             result[k] = mapping ? mapFn.call(thisArg, items[k], k) : items[k];
           }
           result.length = len;
@@ -86,7 +85,7 @@ window.g_ck = "$[gs.getSession().getSessionToken() || gs.getSessionToken()]";</s
         }
         Array.from = function (arrayLike, mapFn, thisArg) {
           if (
-            arrayLike != null &&
+            arrayLike != null &amp;&amp;
             typeof arrayLike[Symbol.iterator] === "function"
           ) {
             try {
@@ -100,7 +99,7 @@ window.g_ck = "$[gs.getSession().getSessionToken() || gs.getSessionToken()]";</s
         };
       })();
 
-      if (window.Element && Element.Methods) {
+      if (window.Element &amp;&amp; Element.Methods) {
         Element.Methods.remove = function (element) {
           element = $(element);
           if (element.parentNode) {
@@ -110,48 +109,77 @@ window.g_ck = "$[gs.getSession().getSessionToken() || gs.getSessionToken()]";</s
         };
         Element.addMethods();
       }
-      //]]]]>
-      <![CDATA[>
-    </script>
-    <script src="/uxasset/externals/x_1812436_dots_e_0/main.jsdbx?uxpcb=$[UxFrameworkScriptables.getFlushTimestamp()]" type="module"></script>
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
-</html>]]>
-    </html>
-  </sys_ui_page>
-  <sn_glider_source_artifact_m2m action="INSERT_OR_UPDATE">
-    <sys_id>3910ef24482142b9a8a7b91e18b4edc1</sys_id>
-    <application_file>067ddc2cdfa74debbc3a9f2130c536b2</application_file>
-    <source_artifact>30513ad0183e424a9169437d0abffcbd</source_artifact>
-  </sn_glider_source_artifact_m2m>
-  <sn_glider_source_artifact action="INSERT_OR_UPDATE">
-    <sys_id>30513ad0183e424a9169437d0abffcbd</sys_id>
-    <name>x_1812436_dots_e_0_dashboard.do - BYOUI Files</name>
-  </sn_glider_source_artifact>
-  <sys_attachment action="INSERT_OR_UPDATE">
-    <sys_id>be5a2e569b3a0ce0bea2d7cb118d08e5</sys_id>
-    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
-    <table_sys_id>30513ad0183e424a9169437d0abffcbd</table_sys_id>
-    <table_name>sn_glider_source_artifact</table_name>
-    <file_name>x_1812436_dots_e_0_dashboard.do - BYOUI Files.zip</file_name>
-    <content_type>application/zip</content_type>
-    <size_bytes>7934</size_bytes>
-    <size_compressed>3016</size_compressed>
-    <compressed>true</compressed>
-    <chunk_size_bytes>933336</chunk_size_bytes>
-    <hash>2f1fb0be4042c04189789585cfa34337530f51ea316c9234098cebb6e75761ee</hash>
-    <average_image_color/>
-    <image_width/>
-    <image_height/>
-  </sys_attachment>
-  <sys_attachment_doc action="INSERT_OR_UPDATE">
-    <sys_id>19e3b42de735054055e10391ca60eea7</sys_id>
-    <sys_attachment>be5a2e569b3a0ce0bea2d7cb118d08e5</sys_attachment>
-    <position>0</position>
-    <data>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</data>
-  </sys_attachment_doc>
-  <sys_attachment action="delete_multiple" query="table_sys_id=30513ad0183e424a9169437d0abffcbd^sys_idNOT INbe5a2e569b3a0ce0bea2d7cb118d08e5"/>
-  <sys_attachment_doc action="delete_multiple" query="sys_attachment.table_sys_id=30513ad0183e424a9169437d0abffcbd^sys_idNOT IN19e3b42de735054055e10391ca60eea7"/>
+      //]]
+      &gt;
+    &lt;/script&gt;
+    &lt;script src="/uxasset/externals/x_1812436_dots_e_0/main.jsdbx?uxpcb=$[UxFrameworkScriptables.getFlushTimestamp()]" type="module"&gt;&lt;/script&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;div id="root"&gt;&lt;/div&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</html>
+        <name>dashboard</name>
+        <processing_script/>
+        <sys_class_name>sys_ui_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:16:01</sys_created_on>
+        <sys_id>067ddc2cdfa74debbc3a9f2130c536b2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>dashboard</sys_name>
+        <sys_package display_value="Dots Employee Onboarding" source="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name>sys_ui_page_067ddc2cdfa74debbc3a9f2130c536b2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 14:16:01</sys_updated_on>
+    </sys_ui_page>
+    <sn_glider_source_artifact_m2m action="INSERT_OR_UPDATE">
+        <application_file display_value="dashboard">067ddc2cdfa74debbc3a9f2130c536b2</application_file>
+        <source_artifact display_value="x_1812436_dots_e_0_dashboard.do - BYOUI Files">30513ad0183e424a9169437d0abffcbd</source_artifact>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:16:01</sys_created_on>
+        <sys_id>3910ef24482142b9a8a7b91e18b4edc1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 14:16:01</sys_updated_on>
+    </sn_glider_source_artifact_m2m>
+    <sn_glider_source_artifact action="INSERT_OR_UPDATE">
+        <name>x_1812436_dots_e_0_dashboard.do - BYOUI Files</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:16:01</sys_created_on>
+        <sys_id>30513ad0183e424a9169437d0abffcbd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 14:16:01</sys_updated_on>
+    </sn_glider_source_artifact>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>933336</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>application/zip</content_type>
+        <file_name>x_1812436_dots_e_0_dashboard.do - BYOUI Files.zip</file_name>
+        <hash>2f1fb0be4042c04189789585cfa34337530f51ea316c9234098cebb6e75761ee</hash>
+        <image_height/>
+        <image_width/>
+        <size_bytes>7934</size_bytes>
+        <size_compressed>3016</size_compressed>
+        <state/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:16:01</sys_created_on>
+        <sys_id>be5a2e569b3a0ce0bea2d7cb118d08e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 14:16:01</sys_updated_on>
+        <table_name>sn_glider_source_artifact</table_name>
+        <table_sys_id>30513ad0183e424a9169437d0abffcbd</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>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</data>
+        <length/>
+        <position>0</position>
+        <sys_attachment display_value="x_1812436_dots_e_0_dashboard.do - BYOUI Files.zip" sys_id="be5a2e569b3a0ce0bea2d7cb118d08e5">be5a2e569b3a0ce0bea2d7cb118d08e5</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:16:01</sys_created_on>
+        <sys_id>19e3b42de735054055e10391ca60eea7</sys_id>
+    </sys_attachment_doc>
 </record_update>

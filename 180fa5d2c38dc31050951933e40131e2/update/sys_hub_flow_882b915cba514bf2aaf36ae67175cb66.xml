@@ -1,114 +1,934 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update>
-  <sys_hub_flow action="INSERT_OR_UPDATE">
-    <sys_id>882b915cba514bf2aaf36ae67175cb66</sys_id>
-    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
-    <sys_update_name>sys_hub_flow_882b915cba514bf2aaf36ae67175cb66</sys_update_name>
-    <access>public</access>
-    <active>false</active>
-    <annotation/>
-    <category/>
-    <description>Sends welcome notification to manager and updates new hire record when a new hire is created</description>
-    <flow_priority>MEDIUM</flow_priority>
-    <generation_source>fluent</generation_source>
-    <internal_name>new_hire_onboarding_welcome</internal_name>
-    <label_cache>[{"name":"Created_1.current.employee_name","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Employee Name","type":"string","base_type":"string","usedInstances":{"6649138f-35ba-4af0-8fa3-f320fafb18b4":["log_message"],"a5631fb4-de80-4fec-8e75-215a41899739":["ah_subject"],"87e949ab-0b01-4bbb-830c-06bbde831e7c":["ah_subject"]},"attributes":{}},{"name":"Created_1.current.start_date","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Start Date","type":"string","base_type":"string","usedInstances":{"6649138f-35ba-4af0-8fa3-f320fafb18b4":["log_message"],"a5631fb4-de80-4fec-8e75-215a41899739":["ah_subject"]},"attributes":{}},{"name":"Created_1.current.manager","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Manager","type":"reference","base_type":"reference","usedInstances":{"682f3f44-d4d1-41a6-9be1-5db8d3445dd3":["condition"]},"attributes":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record","type":"reference","base_type":"reference","usedInstances":{"a5631fb4-de80-4fec-8e75-215a41899739":["record"],"87e949ab-0b01-4bbb-830c-06bbde831e7c":["record"]},"attributes":{}},{"name":"Created_1.current.manager.email","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Manager➛Email","type":"string","base_type":"string","usedInstances":{"a5631fb4-de80-4fec-8e75-215a41899739":["ah_to"]},"attributes":{}},{"name":"Created_1.current.onboarding_buddy","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Onboarding Buddy","type":"reference","base_type":"reference","usedInstances":{"7e42d81c-131c-4cbc-b8b0-aeb241fe0ca1":["condition"]},"attributes":{}},{"name":"Created_1.current.onboarding_buddy.email","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Onboarding Buddy➛Email","type":"string","base_type":"string","usedInstances":{"87e949ab-0b01-4bbb-830c-06bbde831e7c":["ah_to"]},"attributes":{}}]</label_cache>
-    <name>New Hire Onboarding Welcome</name>
-    <run_as>user</run_as>
-    <run_with_roles/>
-    <show_draft_actions>false</show_draft_actions>
-    <status>draft</status>
-    <sys_policy/>
-    <type>flow</type>
-    <version>2</version>
-  <version_record/>
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=firefox,integrationActivatedIn=integrated,timeFromCreateToActivate=55768000,viewActivatedIn=diagramming</attributes>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Sends welcome notification to manager and updates new hire record when a new hire is created</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source>fluent</generation_source>
+        <internal_name>new_hire_onboarding_welcome</internal_name>
+        <label_cache>[{"name":"Created_1.current.onboarding_buddy.email","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Onboarding Buddy➛Email","type":"string","base_type":"string","usedInstances":{"87e949ab-0b01-4bbb-830c-06bbde831e7c":["ah_to"]},"attributes":{}},{"name":"Created_1.current.onboarding_buddy","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Onboarding Buddy","type":"reference","base_type":"reference","usedInstances":{"7e42d81c-131c-4cbc-b8b0-aeb241fe0ca1":["condition"]},"attributes":{}},{"name":"Created_1.current.manager.email","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Manager➛Email","type":"string","base_type":"string","usedInstances":{"a5631fb4-de80-4fec-8e75-215a41899739":["ah_to"]},"attributes":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record","type":"reference","base_type":"reference","usedInstances":{"a5631fb4-de80-4fec-8e75-215a41899739":["record"],"87e949ab-0b01-4bbb-830c-06bbde831e7c":["record"]},"attributes":{}},{"name":"Created_1.current.manager","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Manager","type":"reference","base_type":"reference","usedInstances":{"682f3f44-d4d1-41a6-9be1-5db8d3445dd3":["condition"]},"attributes":{}},{"name":"Created_1.current.start_date","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Start Date","type":"string","base_type":"string","usedInstances":{"6649138f-35ba-4af0-8fa3-f320fafb18b4":["log_message"],"a5631fb4-de80-4fec-8e75-215a41899739":["ah_subject"]},"attributes":{}},{"name":"Created_1.current.employee_name","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Employee Name","type":"string","base_type":"string","usedInstances":{"6649138f-35ba-4af0-8fa3-f320fafb18b4":["log_message"],"a5631fb4-de80-4fec-8e75-215a41899739":["ah_subject"],"87e949ab-0b01-4bbb-830c-06bbde831e7c":["ah_subject"]},"attributes":{}}]</label_cache>
+        <master_snapshot>4970c926c349471050951933e40131eb</master_snapshot>
+        <master_snapshot_digest/>
+        <name>New Hire Onboarding Welcome</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>54f585a2c389471050951933e4013141</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:15:58</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>882b915cba514bf2aaf36ae67175cb66</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>New Hire Onboarding Welcome</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Dots Employee Onboarding" source="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name>sys_hub_flow_882b915cba514bf2aaf36ae67175cb66</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:29</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>30f585a2c389471050951933e40131f9</version_record>
     </sys_hub_flow>
-  <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=882b915cba514bf2aaf36ae67175cb66^sys_idNOT INcbcab8a24aa3432cba0d62fe3d7bb236"/>
-  <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
-    <sys_id>cbcab8a24aa3432cba0d62fe3d7bb236</sys_id>
-    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
-    <category/>
-    <comment/>
-    <flow>882b915cba514bf2aaf36ae67175cb66</flow>
-    <name>Created</name>
-    <trigger_definition>798916a0c31322002841b63b12d3ae7c</trigger_definition>
-    <trigger_inputs>H4sIAAAAAAAAA71W32vbMBD+V4SeNvCg3cYYedvWDQLdCmu7PZQiFOuciCmnIJ2TmpL/fcg/Etlxmoa4fQo+KXfffffdne4eOTk9nYIboyeJKVwXfqz4iPOEGzkBw0f8Rk4M8IRrJHAozU2xAD7iFMwC5TycKVgAKkCq/prOrE7hUnvio7v7hM8lKknWFXxELoeEW6fA8dH52VnCSxe1P57wpTR5+H4Q55/P33/88EkoS16AOBMIKzHTrgyo/cLI4s8xl39oMHVuPnV6QV9S0kvgo0waDwG1NsoBVpgX0sk5UID5yKkn5w7uNl3rdfIcbn/nyK6QfX+gQJ9i5Z/9LtkVoQeIfuRZw0dgmSc8u4ziWGRp7hwgMYmKQROTmpjZeC6nUDnOrsFASqA27GS3Pv76qb3XOK0NIdtN8NKyG90UMYSGtlOCtpVVX+qRlstRWBRNxpHIGqgdOXXMpwtnU7+9iA4qQhI5PckJfPAr1TJISjW1Xh8huL8zQHYN3msbfokCpSdLbmJp1i16Zh37amnGxsG3LFkrxffL4rvYVqMZUoVoUehtiBjaVdBig28PlAGRPAfFrQfHhodxTIesZoDCb+SwbNe10yFt68s0SAfQMyQ8XI9kxq7YGE9vC4nFTlcE3xqZxIKlFgkeaEC1TWT6b+psjmpf3O0N9kZBJnNDb4cc/9bB0wDaN15J3iG40BgrO2aqq++es5dR+RZXv/6G0fQ3i0pTNVC6im6O/FEPuf1sp1GshutdhgflNU6hB0UfC21eVxLJC7JCKiUid5un1NwqMBcROzXnQuMiJ8/XEXfCYvQwzD2IiNbg79hlXW6HwTZ130iyrhxHuQc34CiwCMJmvUtPZ6wmABSbFIxmwDJrjF1pnJY4hn0MhKJ0wVxYhpaYexU4R6/iELRnH1fV6zRTy/iC27iD6ZBQB36zlt5LPe/0wNRoBcJUZ0MMsXbKteMhplnpI8rycDVauT0F70nCDtbi/j/P4KsUDhAAAA==</trigger_inputs>
-    <trigger_outputs/>
-    <trigger_type>record_create</trigger_type>
-  </sys_hub_trigger_instance_v2>
-  <sys_hub_action_instance_v2 action="delete_multiple" query="flow=882b915cba514bf2aaf36ae67175cb66^sys_idNOT IN6649138f35ba4af08fa3f320fafb18b4,a5631fb4de804fec8e75215a41899739,87e949ab0b014bbb830c06bbde831e7c"/>
-  <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
-    <sys_id>6649138f35ba4af08fa3f320fafb18b4</sys_id>
-    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
-    <action_type>5bc1bcc6531003003bf1d9109ec587d4</action_type>
-    <action_type_parent>5bc1bcc6531003003bf1d9109ec587d4</action_type_parent>
-    <active>true</active>
-    <comment/>
-    <display_text/>
-    <flow>882b915cba514bf2aaf36ae67175cb66</flow>
-    <generation_source/>
-    <order>1</order>
-    <parent_ui_id/>
-    <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
-    <ui_id>6649138f-35ba-4af0-8fa3-f320fafb18b4</ui_id>
-    <updation_source/>
-    <values>H4sIAAAAAAAAA8VQPWvDMBD9K+JmJ5DVW0jmLoEspZir9OwIZEmczi7G6L8HZ0poh25ZH+/7c6XII6ilkIYuYEaghmYO04b52CdqyPmSAy/XV7RY8VmPVv0MansOBQ1lFh6hEGpX0iVvfHtL3oJqbV7CRpTCA57iPvBjbl5gUvxOLM7HwRRlUTjTJ2nNup4ErHDdYW8nEUTdY8whLUC3WddqduayScyZFX8rHpadY0Wtv9e9p8S/zywqPg5U69cd6ZFmTbsBAAA=</values>
-  </sys_hub_action_instance_v2>
-  <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
-    <sys_id>a5631fb4de804fec8e75215a41899739</sys_id>
-    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
-    <action_type>c1806bf4a70323008299b39f087901cb</action_type>
-    <action_type_parent>c1806bf4a70323008299b39f087901cb</action_type_parent>
-    <active>true</active>
-    <comment/>
-    <display_text/>
-    <flow>882b915cba514bf2aaf36ae67175cb66</flow>
-    <generation_source/>
-    <order>3</order>
-    <parent_ui_id>682f3f44-d4d1-41a6-9be1-5db8d3445dd3</parent_ui_id>
-    <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
-    <ui_id>a5631fb4-de80-4fec-8e75-215a41899739</ui_id>
-    <updation_source/>
-    <values>H4sIAAAAAAAAA+2UT2/TQBDFv8rK5yghASEURZEqLj0VhCougFZj70u8ZP9Ys+MEK/J3R3EKSV1TmUtPPXr89s3bn2f87ZgF8siWmVDuoLuHSbYnV5+Kv/T8w3zx7u17baIkDf1GBxx0afmkMjZVjpqvo8SpYFvJTSF2j2y5IZcwySpi8hBwtjxm0lS9IG07+ZvvQAL2xDsNT9ZdQgrX6Gc510a3zGN0oPCoH5U61flPFHLF4w4HdWsZ6lPII7GxYbtUx+NHBgmMnk+LmhlBpvCViw3O92hblYRY0qC0e6UNCdr2KdQX6DgaUxK2YdunlEfTXCFalYv1QGh1F8VubEFiY1jNysX6e1hV6xsVcFB/squSksqBoMgYGCVRSQkVLy6pSQKvKJjrqlDaJVXSHg+nU7LbADNdzapzn88OlKAYe4tD37QoUeycTdL5IqSaoci5B19iqCL6ykFgVI5NZHQWHUd14nhpdF9S2Kkm1pNVzrP17ZdrBvcgf1I+/cyv1EZRGz2qpXj3aFAZRWRzNacDizG0f/+SjU5iYlF7BNHW9DdH4vN5pp4CbcHT7o83Mt3Aof9f8B+/AekpDioYBgAA</values>
-  </sys_hub_action_instance_v2>
-  <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
-    <sys_id>87e949ab0b014bbb830c06bbde831e7c</sys_id>
-    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
-    <action_type>c1806bf4a70323008299b39f087901cb</action_type>
-    <action_type_parent>c1806bf4a70323008299b39f087901cb</action_type_parent>
-    <active>true</active>
-    <comment/>
-    <display_text/>
-    <flow>882b915cba514bf2aaf36ae67175cb66</flow>
-    <generation_source/>
-    <order>5</order>
-    <parent_ui_id>7e42d81c-131c-4cbc-b8b0-aeb241fe0ca1</parent_ui_id>
-    <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
-    <ui_id>87e949ab-0b01-4bbb-830c-06bbde831e7c</ui_id>
-    <updation_source/>
-    <values>H4sIAAAAAAAAA+VUTYvbMBT8K8Ln4DRpKSWYwLaX3lrKUihtEc/WbKRGX0jPSU3Ify92YJ2P3cU99NSjxLw38+aN9P1QeHIoVgVTbSGHw6zYkW37y99y8W6xfPP6rVSBs4R8JT32UpvUo5TJ0VL3dRI4N8lEvmvY7FCsHshmzIpIiRwYqVgdCu7ilZDjcfaob0+M5ChtJRwZO4rk1OJay+luMmUdggX5Cz7SMrf1LzR85se30ApNO4ga8IJyNhsPJSiLT74OlJTxG/G+VaoTDyGJw+FDAjGUXJRNmxI8l3DRhg6nCY/HWxv/CcdkKzIn4zfXTtRBdWc2VHq5vhFzNyh18FzN9XL9w1dx/fwsrCHC2KJ+nIeEx14wyAkHVyOV1Tyeun22oAyRsDM95LIDU97mkYKD6EIryCuhYeOA7hv3aRQbsGhjj8kRUCPDvSa/7QtnVZ3m649fzj2/B7keebuy/96PyfHS7OxFuBKakNRZtp7I81Ov5DnYZCUqNG2/HGnUddo5vKynHG2Ww6LK4UuaKPOl6r9/pj//ADAEY7PCBQAA</values>
-  </sys_hub_action_instance_v2>
-  <sys_hub_alias_mapping action="delete_multiple" query="source_id=6649138f35ba4af08fa3f320fafb18b4"/>
-  <sys_hub_alias_mapping action="delete_multiple" query="source_id=a5631fb4de804fec8e75215a41899739"/>
-  <sys_hub_alias_mapping action="delete_multiple" query="source_id=87e949ab0b014bbb830c06bbde831e7c"/>
-  <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=882b915cba514bf2aaf36ae67175cb66^sys_idNOT IN682f3f44d4d141a69be15db8d3445dd3,7e42d81c131c4cbcb8b0aeb241fe0ca1"/>
-  <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
-    <sys_id>682f3f44d4d141a69be15db8d3445dd3</sys_id>
-    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
-    <comment/>
-    <flow>882b915cba514bf2aaf36ae67175cb66</flow>
-    <logic_definition>af4e1945c3e232002841b63b12d3ae3e</logic_definition>
-    <order>2</order>
-    <ui_id>682f3f44-d4d1-41a6-9be1-5db8d3445dd3</ui_id>
-    <values>H4sIAAAAAAAAA5WPzQrCQAyE3yXnInjtrYgHD/6ARRARibuxBrfZkt0qZdl3l2IFr95mvpkQJoHvY9fHUPsqBG4EytO5gCcq49VR+FhLhgN7qUe2krE/BYNgy+YXvbw+bs6/fhl/dQLBlqAE48VyZC8wPnP9yFJaKGEke5nPTK9KEmctCjakOa/2m229XO/qIxRgOXQOh8Pfh+bOzipNKztUbCmSQplyAcEod7EykZ8E5Q1doHzOb6k9KksiAQAA</values>
-  </sys_hub_flow_logic_instance_v2>
-  <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
-    <sys_id>7e42d81c131c4cbcb8b0aeb241fe0ca1</sys_id>
-    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
-    <comment/>
-    <flow>882b915cba514bf2aaf36ae67175cb66</flow>
-    <logic_definition>af4e1945c3e232002841b63b12d3ae3e</logic_definition>
-    <order>4</order>
-    <ui_id>7e42d81c-131c-4cbc-b8b0-aeb241fe0ca1</ui_id>
-    <values>H4sIAAAAAAAAA52PwYoCQQxE/yXnQdjr3EQ8eFh3wUGQRSTTHTXYkwzpbmVo+t+XQRc8763qVZFQBTSnMafY6TJGvgi0P8cG7miMfaD4tJ4cR1bpZraRuf8KJsGB3Tt6qN3OQR/vjP90AcGBoAWn4jmxCszPQp5ZKSsjTORPHwuXzUjSQqVXNM9yOfXZ+6nWzW771a0/v7sDNOA5jgGn/f8vuCsHb/TaPaLhQIkM2lIbiM54TEuX+E7QnjFEqsf6C8LjkzQ0AQAA</values>
-  </sys_hub_flow_logic_instance_v2>
+    <sys_translated_text action="delete_multiple" query="documentkey=882b915cba514bf2aaf36ae67175cb66"/>
+    <sys_variable_value action="delete_multiple" query="document_key=882b915cba514bf2aaf36ae67175cb66"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1812436_dots_e_0_new_hire">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:45:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>54f585a2c389471050951933e4013141</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:29</sys_updated_on>
+        <table>x_1812436_dots_e_0_new_hire</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>882b915cba514bf2aaf36ae67175cb66</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:45:29</sys_created_on>
+        <sys_id>a8f585a2c389471050951933e4013142</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:29</sys_updated_on>
+        <trigger display_value="">54f585a2c389471050951933e4013141</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=882b915cba514bf2aaf36ae67175cb66^sys_idNOT INa8f585a2c389471050951933e4013142"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=882b915cba514bf2aaf36ae67175cb66"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=882b915cba514bf2aaf36ae67175cb66"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=882b915cba514bf2aaf36ae67175cb66^sys_idNOT IN3cadf8aec309471050951933e4013136,f0adb8aec309471050951933e40131a9"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="New Hire Onboarding Welcome">882b915cba514bf2aaf36ae67175cb66</model>
+        <model_id>882b915cba514bf2aaf36ae67175cb66</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_882b915cba514bf2aaf36ae67175cb66</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:09:12</sys_created_on>
+        <sys_id>3cadf8aec309471050951933e4013136</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:21:28</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3cadf8aec309471050951933e4013136"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="New Hire Onboarding Welcome">882b915cba514bf2aaf36ae67175cb66</model>
+        <model_id>882b915cba514bf2aaf36ae67175cb66</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_882b915cba514bf2aaf36ae67175cb66</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:09:11</sys_created_on>
+        <sys_id>f0adb8aec309471050951933e40131a9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:21:28</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f0adb8aec309471050951933e40131a9"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=882b915cba514bf2aaf36ae67175cb66"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=882b915cba514bf2aaf36ae67175cb66"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=882b915cba514bf2aaf36ae67175cb66^sys_idNOT INcbcab8a24aa3432cba0d62fe3d7bb236"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire Onboarding Welcome">882b915cba514bf2aaf36ae67175cb66</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:15:58</sys_created_on>
+        <sys_id>cbcab8a24aa3432cba0d62fe3d7bb236</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:26</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+1X32/TMBD+V6w8gdRJKyCE+gZskyoNJrYBD9Ow3PjSWrh2sZ22Ydr/zjk/Wi9Nt2xrhhB7an12fN/dfZ99vriKnBHjMZihso6pGM4yO+TRIIp6kWQjkPj3nI0k4FgoB0YxeZ7NAM3Om6liUz/HYQaKg3LFp/FEixiOhcXxxWUvmjLFmdMmiwbOpNCLEqOn5zCdSeZwr4RJi0ZtOJho0N/f70X5vqUT3HDOZOrHS9p/13/15vVbyrWzFOg+VbCgE2FyFMLijtm3VovjiZDcgCoQzphBj877v9qIvAbGNSSgxI7IYel8KvgqrCD40mKA8RMls2DJ0orfkH9f5O5k5oRWRTZTCzRIcPlNcjbRi1NIAGOI4UioHEA5KXXM5GrEHFZ5lDqwGN319SpRRwJkWWwbGzFz72Mn5lVBrntt2HGaKnKiyGEZNclzZjfpUoR1B1WuMCr4lfqAosFeH4Osaulpg6uT48CtViRODYbvCKaYVIknroKQDKdsDIUf3FhC7IK6JF9tOPokrBVqHAS/DUu+YBOMzEJEFVkeg+GyiTxtpWNSRbWiKzquRVThr8mlMrcQxtaib/Xtaiz4d/QSMT733OcVCzsQ0PcJKHIGWHztf53zJNi1hEbaTeqsTbQhH9BOht4Vy9HnYvqs1V5oK8F1qCqFhBFrjyFSX3tSwd2CrDtgbUDh3obsHtWjD4AFEovaFaHmN6lQOwBKa0v9b+HsdufPR8BtR0Ai9QIZtHPVM5VtiN67Egp1npFYo7el6049Ixb/HBudKr4NxnoFecEhYal0Lzu8vLWB2/HcXPE31esR4ZkYCjfMZl2+4VxLEa9Z1+j2WbLbJPtRKy5cccLXBVtN2Xs9jO7JjzgAULHjx+GXTVq0I0MYT4MH1xDaE5KhfDQ+lAsLpvD95zRlnNMghtWzYqo5yIOgVCUBUAWz1NnoOigkzTEW7X1HnWDeTXTVBjZdCNjB+MsAs266O3m1AqqTxhZKJKRMDz4mRhlxE0BQEs8h3DqH1Wnj6Wtax3agCU4Q8yTodtPneSQNzV5R8NqpUBjv0+rVSHmH8+ebo53Kc7luSHwsBQcqi7ndXyE5MwJojbUsvc/X18iDLpbGcG9z6BpS8F+w5/IPS0oxS44VAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=882b915cba514bf2aaf36ae67175cb66^sys_idNOT IN6649138f35ba4af08fa3f320fafb18b4,87e949ab0b014bbb830c06bbde831e7c,a5631fb4de804fec8e75215a41899739"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Log">5bc1bcc6531003003bf1d9109ec587d4</action_type>
+        <action_type_parent display_value="">5bc1bcc6531003003bf1d9109ec587d4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>5bc1bcc6531003003bf1d9109ec587d4</compiled_snapshot>
+        <display_text/>
+        <flow display_value="New Hire Onboarding Welcome">882b915cba514bf2aaf36ae67175cb66</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:15:58</sys_created_on>
+        <sys_id>6649138f35ba4af08fa3f320fafb18b4</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:26</sys_updated_on>
+        <ui_id>6649138f-35ba-4af0-8fa3-f320fafb18b4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91UwYrbMBD9FaNzYuJk3e3mVpIuFLpZaCA9LIuRpXEikCVXlpNNQ/69I1t23DSUpBQKBV/m+c3ozdOMXg5EcDIlccqilLF38SQajSb4pVnEH6LRA7D4/T2/JwOiaA7IlHqdSNiCRGhLZeUwoTKNIRdlIel+5dFPDco2QnIDikxfXgekoAbrWDBkejj7ZfcFJJKmWHpKZhstGGD6tfLaxM9e2wW57gCEWFtaG+50jAYE3iwoDnhURmUJA5JTxanVZt8hBih/VvIEbISyWI048lspvmPpu5HjZYAtMWj+dWHi3WngRkOJjR865cNhsNAKguGwZ21P5nFw4npvzy7AM6M+8ys1Sqh1j7xD5EQe98kfjdGmRwUfe+7kiNfEIaOVtLPbO4iu7mB8SweTGzq4cx005j8XVmgcPRK50aCp9GKZllWuFs34kK7f1dmsN+j84shXJV43FG6k3Iz4gcmWG7370s7Do1C1Iv9TakZlF1FrjUgr6/w9EJCQY6Ekp0WBRiSF0VtRJ6PYPFxLDMJM6h0eWoq1CilzrYU4wTR8RHxewytqhGvzCctg8rEezuRb5c5tGvWKk9oWRyiZEYX9gOW24MU5s+udHE9+t5MQ/7yDOZQlXUPvZhawCzbCQKBVqqnh2FlQWmos8CDTZhocDjNcOgyTKGSVQddsCHkh9R4gcaWPx2AYLF1KMEfe5Yy6ZIJWIP3XN+rfiPizJ3GJM1GvwbX2t4lPnfcXL8Q/i2Vbvt3Wv/YsjuP4tnexW82bNvN/X7zXH0YyVMitBwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6649138f35ba4af08fa3f320fafb18b4"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="">c1806bf4a70323008299b39f087901cb</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="New Hire Onboarding Welcome">882b915cba514bf2aaf36ae67175cb66</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>7e42d81c-131c-4cbc-b8b0-aeb241fe0ca1</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:15:58</sys_created_on>
+        <sys_id>87e949ab0b014bbb830c06bbde831e7c</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:26</sys_updated_on>
+        <ui_id>87e949ab-0b01-4bbb-830c-06bbde831e7c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227bOBD9FULPhiLf47y1CYIG2DaLNOhi0RYCRY4ibihRS1Fx3CD/vkNdLDl2VNd2u7uAn2wOOZzbOcOxPz85gjtnTn926k2CcESn3nAw9LzTwWwWDGehdzqdeX0+cnpOQmPAk4YGEvxi0XMeqMyt8NHvn/YHo+HE58pkPvien8Dcj4S2p7jIUkkXn7Y6zCIhuYbEOfv8teekVKMlA9o5e3qxZRYp+JIGIPHOW+sV+VB6tW1EK8qvRGitvJQpza1D/Z4DjwYSDmgvpDKDnhPThFOj9GIp0UD5dSIbQSQSY41GQAzVd2CIBoZXElO5EdPHTHxDq6eeVQ8BQ2bWCae19KuklmIWKcHgOjVCJaWkvKzcVDKPkw9lcLYcENJcmrocKMkzvA9SG4r1rXI0/Bip+U1t8FIkRdTVplSMyuWKGqNFkBvIbJ1AQowX+TFNU5Hc+alWD6JQRl9i907iwg2lmqPRTNwlLmXWcRczR91LlF8U4k9UCxvFe7wGlbGumZ8xLdI6tsK481xkxf87t/6U8VWR+GUy8ECp9gbNPEDl9HOvgr43mQTBJBhPhw1QZizk0yCc0CkbNsCYUwRiTPW9DzEVsoX//jrKjc73gDMqn1wW4fW29rJWvkqYzDmQP2p3uyKo8B0oJYEmDbgHe4G7RCIximDt5IJQsrRshQaxXziA36ghIiMZlsslt4qIyvmWRo8sVE7iPDN4zODOCm3cNmNGv4QxVWkr6cXGuv8vKLUvdca8q8cCa4BHIz/Lg7+AmRZr/sSyRvQBSACQEJpZD4HjF3KdBIpqjpGStznnCxIqTZ6ezhFvBrjfd1mutYUMxKlUCyhb8/PzOg1/io3dSP0RC5rc1YTeIndLxWXmNmWzYnBW314ReNJNYAvTDfxtvT3e8fU5IFVoZ7nDwUpxA8UXLZ58yT1vyKJB8QlruH1TgNrGXB48qU9+SUpBWi5fp4Ltx6q5NljSgRKczIgBGpMY4gC0W5lIN1r4Hd+QDLAxPwirtnqrodl91pjFZ8C2dUQkiUCmxWlrzI6BxLb3PLVnshSAd1u9jWhyby/rleJAn5Qb727aJL/FKFbvWe8Wx0z/YKbJ9qnerWm+u33/W90yt+BQrfa2ZNAapapmGZlYNq1yutuss+yVk/F4ODk2y/aons75gGuVplVsxVS0bw8dddaf8abg5WjYaqEb3vVN08LOML1QLLeJJFcXNVq38Lb5AVoMtDe11y+jqFDLKyO+4A14vb0GdexoiglMTNYayufCRNiQNszXw8EqzHFaFwUQN8P9qtk+LOzL6WVn1DPsntp/gb5qcP93xofW/wvfm7m7/9egK13PqG4OuM2r4RdvkVsgYBM1flD7ICPy90NdMkitx/3KYDw8DsaH7fUcpIhFUdzD9HneWXfwVkrNWAviB+zoq1DcwqVa8fx83b9XoDjac/A4YvGnY7Hf/TN9sjpk/howbuHTcg5+gcagC47jIxz/q3D8+g8ObVTSqRkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=87e949ab0b014bbb830c06bbde831e7c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="">c1806bf4a70323008299b39f087901cb</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="New Hire Onboarding Welcome">882b915cba514bf2aaf36ae67175cb66</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>682f3f44-d4d1-41a6-9be1-5db8d3445dd3</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:15:58</sys_created_on>
+        <sys_id>a5631fb4de804fec8e75215a41899739</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:26</sys_updated_on>
+        <ui_id>a5631fb4-de80-4fec-8e75-215a41899739</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YW0/jOBT+K1aeq5JeaClvLAiBtAMrBs0+zIwixz5pvDhxNnYoXcR/n+Nc2rQNmartsLtSn8DHPj637zs57tdXR3Dn3OlNztyRHwzp2B30B6571p9M/MEkcM/GE7fHh07HiWkEeNJQX4KXLzrOM5WZFb54vbNefzgYeVwZ7YHnejHMvFCk9hQXOpF0/mWrwywUkqcQO+dfv3echKZoyUDqnL+ubZl5Ap6kPki889F6Re4Kr7aNaEX5nQitlXWZSrl1qNdx4MVAzAHtBVRq6DgRjTk1Kp0vJClQfh/LpSAUsbFGQyCGplMwJAWGVxJTuhHRFy3+QatnrlUPAENm1gmntvTKpBZiFirB4D4xQsWFpLis2FQyi+K7IjhbDghoJk1VDpRkGu+DxIZifSsdDT6HavZQGbwWcR51uSkVo3Kxosakws8MaFsnkBDhRV5Ek0TEUy9J1bPIldGXqDuVuOgGUs3QqBbTuEuZdbyLmaPda5Rf5eIvNBU2ik94DSpjXbWnWSqSKrbcuPOWZ8X7O7P+FPGVkXhFMvBAoXaBZp6hdPqtU0LfHY18f+SfjgdLoExYwMd+MKJjNlgCY0YRiBFNnzyIqJA1/Pc2UW7SbA84o/LJdR5eZ2svK+XbmMmMA/mzcrctghLfvlISaLwEd38vcBdIJEYRrJ2cE0oWlq3QIPZzB/A/aojQRGO5uuRREVE6X9PokLnKSJRpg8cM7qzQpltnzPBDGFOWtpReNdb9f0Gpfalzytt6LLAl8Gjo6cz/C5ipseYOZuQGuz65j31FU46BnZPX10tElQHu9bosS1MLDIgSqeZQNOC3N6IRAUY3Hs23PAwbz22S8gMs7kb4z1jseFqRfYu8LhQXWW3KdMluXd1eknvUTm4L4QZu175L7vHLdEAa0dZyB/2V4vqKz2sc+pa57oCF/fwvNOCb3CkjAsGoDaQ4fVId/1YKkmJ5QXAOIxX0SUg18QFiQjkCperbanmznmsDEUHg1KWG6ieNys9QamubMuDd0njSaPsP/PxowJ7+LNCHNUMsBPYkBX4ArC2IdYYhUilLWxRXWL5EItE4Gg0UCuwVOTWJpWa78ceQxk/2K9MpxH56UmzcPNQz+Qg0Wr1ns8Mc6/FL6kG2L8huDfjm8dPvVfvdgo+V2m8FGzfoWTbe0ERy2XbHu81Ui747Oj0djI6Nt/4kSGa8z1OVJGVs+fS1bz8ettaf8WXBixG01o4bBoSmOWRnmF4pltlEkturCq1beLt86OaD80Pl9XoUJWp5acQTfAled68HwYXWiglMjK4N/zNhQhznG+b4QX8V5vgqEDkQm+F+u9w+LOyLSWhn1DNsoqm3hr7ygfDvjCK13zF+Ntu3/35CV7qeUe0c6CJS6BTSbl74JkZsp3SQ4frngS34ojajfGekHhxH6sN2dg5SRCIv7mG6Om+tO7grpWasBugD9u9VKG7hUqV4ebnp3ztQHO45Zhyx+Mux2Gt/4I9WR8qPAeMWPi2m3jU0+m1wPD3C8b8Kx+8/ANLCDrv/GQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a5631fb4de804fec8e75215a41899739"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=882b915cba514bf2aaf36ae67175cb66"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=882b915cba514bf2aaf36ae67175cb66^sys_idNOT IN682f3f44d4d141a69be15db8d3445dd3,7e42d81c131c4cbcb8b0aeb241fe0ca1"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7470c926c349471050951933e401316d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire Onboarding Welcome">882b915cba514bf2aaf36ae67175cb66</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:15:58</sys_created_on>
+        <sys_id>682f3f44d4d141a69be15db8d3445dd3</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:26</sys_updated_on>
+        <ui_id>682f3f44-d4d1-41a6-9be1-5db8d3445dd3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K0PPwdhxE9a8la6FwtqMJRTGKOZauk7EZMmT5KSZyX/flT/S0GSsG3vcW3Tu1zn3nrhhpvZV7d3SXDknV5rNvj6NmNQBo98N01AimzFutJBeGs1GbAOqDljTXFsEjyJLIl5bi9pHJWhYod3v7xYP8+XN/aflF6oQ0lUKdo9/XMjXUgmKd7QqsMTGo2Wz5lXI7yrMFOSoqP/CW6lXVC4FvS5hUkySeMLT8TQdx/H4/UWST9M8GYsU8GJKeUPh9ZHKM8LDEILc0N5YEbiM4xHDZ49aIM0rQDkcMdIjwBu7YzNvawJIsZhrtTtkrKX21I2F3Gcnf2DoFMchs0ASxrGLHp5Zv8YO5msjOc6rlluLeMhVX8ONqkv90EkIB8ACauWHAxBSO+qHVSAdaPScisXabD8PA2+lbgX2QWU4qMMLPK0hrz26cA1UWFKjrISqouVklTUb2RYTlzJaKXpEhTJbGhp8FgEPxCPaEUS3hH9o4UewMqi4pzZUTBd0meNWVoO2djjbt1vJvteBT6evV5J1y6CEruyKxmywJ70fnfo5a4EXU5+69R/ZsIihSC55ct6GkJ6z4buPLXJqxoH1LxyZ/MaRPfImS04m/x157MhAMwcnedZ+Jald+H//tSWfgvW6Ea7zkEAuHTFZBuxu+BKHwI6uLvkxtDX2W9Dwgu1/AuBqRhfTBQAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b870c926c349471050951933e4013171</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire Onboarding Welcome">882b915cba514bf2aaf36ae67175cb66</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:15:58</sys_created_on>
+        <sys_id>7e42d81c131c4cbcb8b0aeb241fe0ca1</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:26</sys_updated_on>
+        <ui_id>7e42d81c-131c-4cbc-b8b0-aeb241fe0ca1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K0PPwdhJE9a8lW6FwtqMJRTGKOZauk7EZMnTR1Iv5L/vyh9taDI2yh73Zh3dj3PuPdaemeDr4N3KXDkn15rNvz2OmNQRo+8901AhmzNutJBeGs1GbAsqRGy/v7YIHkWeJTxYi9onRhcGrJB6nRdBiOZwuF3eL1Yf7z6vvlKqkK5W0Dy8vQLfSCUosCNagyV+Hi2b719d+abGXEGBihotvaWClC4FnS5hWk6zdMon49lknKbj9xdZMZsU2VhMAC9mFDckXh/pPjOK2IQgN5Q3VkQu43TE8MmjFkj9SlAOR6wCLcAb27C5t4EAki4WWjXPERupPVVjMfbJyZ8YK6VpjCyRhHHsbp+PeT/PDuYbIzku6pZbi3goVJ/DjQqVvu8kxE1gCUH5YROEBEf1sI6kI42eU7ncmN2XoeGN1K3A/lIZDur5BJ7GUASPLm4DFVZUKK+gruMya2u2sk0mLlWyVnRISmV21DQ6LwEeiSc0I0huCP/Qwg9gZVRxR2UomTbocsetrAdtbXN2aKeS/wiRT6evV5J3w6CALu2K2myxJ30YnTo8b4EXm5/a9h/ZsEyhzC55dt6GMDlnw3efWuTUjAPr3zgy+4Mje+SvLDmd/nfksSMjzQKc5Hn7blK5+H+/2ZKP0XpdC9d5SCCXjpisInY7vM3xoqGtS34M7Yz9HjW8YIdf1z5GqeUFAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=882b915cba514bf2aaf36ae67175cb66"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=882b915cba514bf2aaf36ae67175cb66"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_882b915cba514bf2aaf36ae67175cb66</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:09:12</sys_created_on>
+        <sys_id>34adf8aec309471050951933e4013131</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Dots Employee Onboarding" source="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:09:12</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_882b915cba514bf2aaf36ae67175cb66</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:09:12</sys_created_on>
+        <sys_id>81adf8aec309471050951933e401313e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Dots Employee Onboarding" source="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:09:12</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_882b915cba514bf2aaf36ae67175cb66"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_882b915cba514bf2aaf36ae67175cb66"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=firefox,integrationActivatedIn=standalone,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>-1</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Sends welcome notification to manager and updates new hire record when a new hire is created</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>new_hire_onboarding_welcome</internal_name>
+        <label_cache>[{"name":"Created_1.current.onboarding_buddy.email","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Onboarding Buddy➛Email","type":"string","base_type":"string","usedInstances":{"87e949ab-0b01-4bbb-830c-06bbde831e7c":["ah_to"]},"attributes":{}},{"name":"Created_1.current.onboarding_buddy","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Onboarding Buddy","type":"reference","base_type":"reference","usedInstances":{"7e42d81c-131c-4cbc-b8b0-aeb241fe0ca1":["condition"]},"attributes":{}},{"name":"Created_1.current.manager.email","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Manager➛Email","type":"string","base_type":"string","usedInstances":{"a5631fb4-de80-4fec-8e75-215a41899739":["ah_to"]},"attributes":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record","type":"reference","base_type":"reference","usedInstances":{"a5631fb4-de80-4fec-8e75-215a41899739":["record"],"87e949ab-0b01-4bbb-830c-06bbde831e7c":["record"]},"attributes":{}},{"name":"Created_1.current.manager","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Manager","type":"reference","base_type":"reference","usedInstances":{"682f3f44-d4d1-41a6-9be1-5db8d3445dd3":["condition"]},"attributes":{}},{"name":"Created_1.current.start_date","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Start Date","type":"string","base_type":"string","usedInstances":{"6649138f-35ba-4af0-8fa3-f320fafb18b4":["log_message"],"a5631fb4-de80-4fec-8e75-215a41899739":["ah_subject"]},"attributes":{}},{"name":"Created_1.current.employee_name","label":"Trigger - Record Created➛x_1812436_dots_e_0_new_hire Record➛Employee Name","type":"string","base_type":"string","usedInstances":{"6649138f-35ba-4af0-8fa3-f320fafb18b4":["log_message"],"a5631fb4-de80-4fec-8e75-215a41899739":["ah_subject"],"87e949ab-0b01-4bbb-830c-06bbde831e7c":["ah_subject"]},"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>New Hire Onboarding Welcome</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="New Hire Onboarding Welcome">882b915cba514bf2aaf36ae67175cb66</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:21:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4970c926c349471050951933e40131eb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:28</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=4970c926c349471050951933e40131eb"/>
+    <sys_variable_value action="delete_multiple" query="document_key=4970c926c349471050951933e40131eb"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=4970c926c349471050951933e40131eb"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=4970c926c349471050951933e40131eb^sys_idNOT IN4570c926c349471050951933e40131ed"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>4970c926c349471050951933e40131eb</id>
+        <name>New Hire Onboarding Welcome</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:21:30</sys_created_on>
+        <sys_id>4570c926c349471050951933e40131ed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:21:30</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=4570c926c349471050951933e40131ed"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=4970c926c349471050951933e40131eb^sys_idNOT IN45700d26c349471050951933e4013108,81700d26c349471050951933e401311c"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="New Hire Onboarding Welcome">4970c926c349471050951933e40131eb</model>
+        <model_id>4970c926c349471050951933e40131eb</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4970c926c349471050951933e40131eb</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:21:30</sys_created_on>
+        <sys_id>45700d26c349471050951933e4013108</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:28</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=45700d26c349471050951933e4013108"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="New Hire Onboarding Welcome">4970c926c349471050951933e40131eb</model>
+        <model_id>4970c926c349471050951933e40131eb</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_4970c926c349471050951933e40131eb</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:21:30</sys_created_on>
+        <sys_id>81700d26c349471050951933e401311c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:28</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=81700d26c349471050951933e401311c"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=4970c926c349471050951933e40131eb"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4970c926c349471050951933e40131eb"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=4970c926c349471050951933e40131eb^sys_idNOT IN19700d26c349471050951933e4013152"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="New Hire Onboarding Welcome">4970c926c349471050951933e40131eb</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:21:30</sys_created_on>
+        <sys_id>19700d26c349471050951933e4013152</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:21:30</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+1X32/TMBD+V6w8gdRJKyCE+gZskyoNJrYBD9Ow3PjSWrh2sZ22Ydr/zjk/Wi9Nt2xrhhB7an12fN/dfZ99vriKnBHjMZihso6pGM4yO+TRIIp6kWQjkPj3nI0k4FgoB0YxeZ7NAM3Om6liUz/HYQaKg3LFp/FEixiOhcXxxWUvmjLFmdMmiwbOpNCLEqOn5zCdSeZwr4RJi0ZtOJho0N/f70X5vqUT3HDOZOrHS9p/13/15vVbyrWzFOg+VbCgE2FyFMLijtm3VovjiZDcgCoQzphBj877v9qIvAbGNSSgxI7IYel8KvgqrCD40mKA8RMls2DJ0orfkH9f5O5k5oRWRTZTCzRIcPlNcjbRi1NIAGOI4UioHEA5KXXM5GrEHFZ5lDqwGN319SpRRwJkWWwbGzFz72Mn5lVBrntt2HGaKnKiyGEZNclzZjfpUoR1B1WuMCr4lfqAosFeH4Osaulpg6uT48CtViRODYbvCKaYVIknroKQDKdsDIUf3FhC7IK6JF9tOPokrBVqHAS/DUu+YBOMzEJEFVkeg+GyiTxtpWNSRbWiKzquRVThr8mlMrcQxtaib/Xtaiz4d/QSMT733OcVCzsQ0PcJKHIGWHztf53zJNi1hEbaTeqsTbQhH9BOht4Vy9HnYvqs1V5oK8F1qCqFhBFrjyFSX3tSwd2CrDtgbUDh3obsHtWjD4AFEovaFaHmN6lQOwBKa0v9b+HsdufPR8BtR0Ai9QIZtHPVM5VtiN67Egp1npFYo7el6049Ixb/HBudKr4NxnoFecEhYal0Lzu8vLWB2/HcXPE31esR4ZkYCjfMZl2+4VxLEa9Z1+j2WbLbJPtRKy5cccLXBVtN2Xs9jO7JjzgAULHjx+GXTVq0I0MYT4MH1xDaE5KhfDQ+lAsLpvD95zRlnNMghtWzYqo5yIOgVCUBUAWz1NnoOigkzTEW7X1HnWDeTXTVBjZdCNjB+MsAs266O3m1AqqTxhZKJKRMDz4mRhlxE0BQEs8h3DqH1Wnj6Wtax3agCU4Q8yTodtPneSQNzV5R8NqpUBjv0+rVSHmH8+ebo53Kc7luSHwsBQcqi7ndXyE5MwJojbUsvc/X18iDLpbGcG9z6BpS8F+w5/IPS0oxS44VAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=4970c926c349471050951933e40131eb^sys_idNOT IN01700d26c349471050951933e4013141,1d700d26c349471050951933e4013143,91700d26c349471050951933e4013143"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Log">5bc1bcc6531003003bf1d9109ec587d4</action_type>
+        <action_type_parent display_value="Log">0e0ae8c2531003003bf1d9109ec587c8</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>5bc1bcc6531003003bf1d9109ec587d4</compiled_snapshot>
+        <display_text/>
+        <flow display_value="New Hire Onboarding Welcome">4970c926c349471050951933e40131eb</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:21:30</sys_created_on>
+        <sys_id>01700d26c349471050951933e4013141</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:21:30</sys_updated_on>
+        <ui_id>6649138f-35ba-4af0-8fa3-f320fafb18b4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VUUWvbMBD+K0bPiYmTel3zNpIVBm0KC3QPpRhZPicCWfIkOWkW8t93smXHS8NIoLCHgV/u83fSfZ/u7mVPeEamJE5ZlDL2KZ5Eo9EEvzSPsrtodAcs/nyb3ZIBkbQAZAq1SgRsQCC0oaJyGJe5wjDjphR09+zRbw3K1lxkGiSZvrwOSEk1nmNBk+n+5NelhQia4u1T8uCrOFOY3ZUOYmvFGfj4wafNWlDpzJUxGhB4syAzwPtzKgwMSEFlRq3Suw7RQLMnKY7AmkuLpxFHfjP8F953M3K8HFARg+ZfFybenAbO59TSpdUVs5X21KZYg17sO4nDYbBQEoLhsOd2r/TD4Mj1dp+8iWdGfeYPqiWXqx55i8iRPO6Tv2qtdI8KPvbcyQFfLoOcVsLOrlcQXaxgfI2CyRUKbpyCxvyn0nKF3Ugi1zM0Fe3TKFEVctH0Gen0Pp+0f4POz05BZbAFoHRt5vrGN1G+XKvt97ZH7rmsK/I/hWJUdBG1VvO0ss7fPQEBBR6UFLQs0Yik1GrD62QstghXAoMwF2qLlxq+kiFlTlqIXU3De8TnNfxMNXcyH/EYTD4MiNmZmaDGHMViCyc/K1dJI91rSGqj6hSmeWm/4AUb8OU6++txHk/+Ns4Q/zm+BRhDV9B7qwVsgzXXECiZKqoz1BoYS7WFLMiVngb7/QxHE8MkClml0UcbQlEKtQNI3NGHQzAMli4lwKGD8xn1kQmag/T3i+zfFHHd3rzA6HYeHjuXz1rvd6fBdqsnrL87ly3Yju+H7c5xHH/M8jy3jt4P+FXz/f+N7+tv2jiR+RgIAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=01700d26c349471050951933e4013141"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="New Hire Onboarding Welcome">4970c926c349471050951933e40131eb</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>7e42d81c-131c-4cbc-b8b0-aeb241fe0ca1</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:21:30</sys_created_on>
+        <sys_id>1d700d26c349471050951933e4013143</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:28</sys_updated_on>
+        <ui_id>87e949ab-0b01-4bbb-830c-06bbde831e7c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227bOBD9FULPhiJfYsd5axMEDdA2iyToYtEWAkWOIm4oUUtScbxB/n2HkmzJl7pWkwJpN0+2hpc5MzpnhtTnB09w79jrT4+CcRSP6CQYDoZBcDSYTqPhNA6OJtOgz0dez8toCjjT0khCWD70vDsqC2e8D/tH/cFoOA65siaEMAgzmIWJ0G4WFyaXdP5pr8ksEZJryLzjz197Xk41erKgveOHtaF9cUsagcSp1w74N+Kw83yr7X17LflYDSjNHZ5+z4N7CxkHBBJTaaDnpTTj1Co9X1o0UH6RSTRYXeBzIjLrNkyAWKpvwBINDHcktoaX0nsj/kU0R4FbHQMGzBw4r/UY1imtzPEptfQK92e20PVUlijBwFSp4hDTQtqTtq2acJFbobJqSYWgWq1kkWYfq0x5yw0WbxAthUEQkLvwXUB1tPFVomaXC5RnIiszVQ9KxahcPlFrtYgK6/A8eCAhxY3ClOa5yG7CXKs7US5GLKl/I/HBj6WaoVMjbjKfMgfcx2xT/wztp6X5E9XCRfEBt8HFSBITGqZFvoitdO499jwzNyeSGtPEiMkN/ykcwiriOrawSo9bUm70Bh3fQR3GY6/WTzAeR9E4OpwMGx5OWcwnUTymEzZseDejyOaU6tsQUipkS0T9Tak4znTWxB5YFpo4z5gsOJA/F6B24axFEiklgWbrCkGkB2dldpcKGXRUSG2oJVJRk1hF8GXKOaFkCckZLSqoRIb/qCXCEINvyyfXiog6qtaKHpmrgqSFsTjN4siK+Py27kYvV3c1HWrr6Vau/BLCfH4BHvJdjQBYQ2yahKaI/gZmW9r7C9mR0DsgEUBGEBZiBo5/yEUWKao5xk7eFpzPSaw0eXg4Qdpa4GHfZ4XWjnmQ5lLNoeofj4+bYv4pPrqVhj2ytCgNV8scbctbXQsMUiW7WSsFVwtjXQbGu8tA1Rc3qkCrDwYvV5H/X8HRnVSKByvEiRSft9T2pQiCIUsG5S9ssP9NKQ2XhWriwWLml6wy5NXjtwXlmoNqto2WoqIEj5rEAk1JCmkE2q9d5Fs9/IGdzgB2iTvhlq3uaqm5NY1b7EmuxyCxSQIyL2c7Z+5cS1yvKXI3x+QAfLfX64Rmt26zXmWO9EE18O6yXSquMYrVfTZrzmumO2aa7J/qbqV3D70sSu/bSi0b8qmLbmJTuVZy311/eN8U3MmPnbuWFXd8eDgcv5bcJ18+8hkfcK3yvI6tPKE9fyUe7WQW4w2VqtNuqxBvOWNsO7l0JvsekJpreXkQv1xAW4dak54rVpQvSfA17p/WI+T8tJFA8KSrB5ZFxQTmxbSuGTNhE6xqW24Mw8GqWPD+IUpmbhfNeTP8AsRTHb86aCe+AqpZciZAuledFa64e+uaYljPdbjG5PqK8lKOOK3PPd+7Xez+zERXqrVVuxXmN50tLPulXxJsm/A6ru54Gfh+UEuRqs0Iu1wBhq9XgBfQjzhIkYqSED+rF/GdnIJghUaMtYTyDF1nD+cLQp+cbCLpQujRE49Yr4z+VRjd3/3JZLx6UH9uSu/hfXlrWON01JnUh6+k/s1J/fU/X+ktgPAbAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1d700d26c349471050951933e4013143"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="New Hire Onboarding Welcome">4970c926c349471050951933e40131eb</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>682f3f44-d4d1-41a6-9be1-5db8d3445dd3</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:21:30</sys_created_on>
+        <sys_id>91700d26c349471050951933e4013143</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:28</sys_updated_on>
+        <ui_id>a5631fb4-de80-4fec-8e75-215a41899739</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YW1PjNhT+Kxo/Z4JzIQHeKAwDM7vQAWb7sLvjkaXjWEW2XEkmmzL89x7ZcuJcmk0K22FbnhIdXc5F33eOjj8/BYIHJ0Hv+CgcxcmQjsNBfxCGR/3j43hwnIRH4+Owx4dBJ8hpBrjS0lhCVA06wSOVpRN+i3pHvf5wMIq4siaCKIxymEap0G4VF6aQdPZpp8UsFZJryIOTz187QUE1arKgg5Onlald7ZY0BolL753hf+OHnRUbZR/ae8l1PaE0d/b0OgF8s5BzQEMSKg10gozmnFqlZ3OJBspvcokCq0scpyK37sAUiKV6ApZoYHgisd68jH4z4k+05ih0uxNAh5kzLmgNIx/SWpycU0vv8HxmS+2XslQJBqYOFYeEltKetWX1gpvCCpXXW2oL6t1Klll+XUcqmB/Q3CBKSoNGQOHcdw55b5O7VE1vGysvRF5Fyk9Kxaicj6i1WsSldfY8BSAhw4OijBaFyCdRodWjqDajLVl3InHQTaSaolIjJnmXMmd4F6NNuxcoP6/En6gWzouPeAxuRpCYyDAtisa3Snnw3AnMzJxJaszCRwxu9EfpLKw99r5FdXjcluqgU1T8CN6N547nTzgaxfEoPhwPFjg8Zgkfx8mIjtlggbspRTRnVD9EkFEhWyTqrVPFYWZvTuxgS8OJq5zJkgP5rTFqm52eJLFSEmi+yhC09OCiiu6cIf09GeIFniI1NIlVBC9Tzgglc5Oc0CKDKsvwH7VEGGLwtrrkXhHhvWrt6JCZKklWGovLLM4ska/b5t3w7fLOw8FLzzdi5acg5usT8JBvKwTAFsCmaWTK+HdgtsW9a5iSSyxA5CaPFdUcXT0hT09nCE4LPOp1Wam1wxdkhVQzqKvE8zMxCCRrNi6tpiIMBK5bp/a/oHG/tLFDBJu0cTeP36aY+jxhEEb5ZCVN3DVCnyJG21NEXTPXMkSrRoZvl63/XzLSrVBK+kvAiRWftZj4pQzDAUv71S9sYAm5VlYkglHnWr36oFn+xQuKenhK8GFJGgKRlBoSA+SEcsRbU0TU4mQMg4WMIP7aUkvNg8HNj+B3GxdE4F2vvNio+1cskgawwDwKtGFFEUuBPUiB1cjpgtwgIgmV0uuiOMILLSTSlaPSRKHAHVERnDiCb1d+n9L8wZW8Ti2O9UE9cXnbjuQ90Gz5nPU89X4fP+Q+yO4Xsl8a34F7TRr/pWbeGhV9Ak9tJlfS9+X9xw+L5D3+Z++7efYeHR4ORu/p+8VNTjHlfa5VUXjfqpfg62f14VZkMb6AUv2qbiX1DY+VTW+ivcG+g0mL9r968N82pq2a6kHPFSurSxJ8BfvnfoZcnS8oEL6oxTk1RjGBcTGtdmYqbIoNyobOZNBfJgv2OaJC5mbSXC2m3wB56qfcHtxJ7oBqll4IkO6q8zKLK7Qvc4phWtfRCpJ9K/RWnkutz0rf62K2f86iS9naqu0M6yIQ6QR0t8LVJr7ttmnPNuL7Lswpqdb92ad5GLw3D2+g+nCQIhMVIH5U5eFbMQXhEowYa9HiFWrMDsobQJ+drVuyD6CHL3xQvSP6Z0F0b/vHltHys/y1Ib2D9nmPsILpeG9QH76D+j8O6q9/AfxHM7FGHAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=91700d26c349471050951933e4013143"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=4970c926c349471050951933e40131eb"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=4970c926c349471050951933e40131eb^sys_idNOT IN49700d26c349471050951933e401313f,81700d26c349471050951933e401313d"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b870c926c349471050951933e4013171</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire Onboarding Welcome">4970c926c349471050951933e40131eb</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:21:30</sys_created_on>
+        <sys_id>49700d26c349471050951933e401313f</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:28</sys_updated_on>
+        <ui_id>7e42d81c-131c-4cbc-b8b0-aeb241fe0ca1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0PPxthJE9a8lXSFwtqMJRTGKOZakhMxWfL0kdQz+e+78kcSmsDWbY97i47uPfecm2O7Idq7yju70jfWirUis6/PEREqYPi7IQpKTmaEasWEE1qRiGxB+oA1zdxwcJxlaUy9MVy5WKtcg2FCrbPcM1bv9/fLx8Xqw8On1RdsZcJWEuqnP2egGyEZFnZCKzCoz3FDZs2rK8FwwDVMikmaTOh4NB2PkmT0/irNp+M8HbEx8KspEkrIucTS+YnDC6ZdXQXIOoPK+vPHvnU5gNqwIGWURIS/OK4YRxEFSMsjUoJi4LSpycwZjwA6Zwsl60PFRiiHbCTUvljxgwemJAmVBUdflHe3h2PWr7ODi1twgFI8dd70pXSjBeW22wjjBXjp5qdYV7CoWpdti4NcDt1a+lI9dssgB4Lh30PEWxTBq+A0aO+NFMuN3n0eVN4J1W6lv5SagjycwOHucu+CnoZwyUskykqoqhCAyuitaJtRSxmvJR7iQuodDg1pjYEG4TEuFuI7xG9b+AmMCC4ekAabMQs2s9SIavDWDif7iNjaziVYe/SIy82++6Cwc9x7y7r1hJaW6AYHb3lvYx+dPydZCxwflvPwvznMRQJFek3Ty2GG8aUwv+syeh7pQd9bcp3+Itc98lvBnkz+5/qvcx1k5mAFzdo3NtKFV8s/DPZzCHA39LBsKixqWwXsfvhOhIsaEyXoKbTT5ltwdcT2PwFo8fi0cQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7470c926c349471050951933e401316d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="New Hire Onboarding Welcome">4970c926c349471050951933e40131eb</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:21:30</sys_created_on>
+        <sys_id>81700d26c349471050951933e401313d</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:28</sys_updated_on>
+        <ui_id>682f3f44-d4d1-41a6-9be1-5db8d3445dd3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VW2vbMBj9K0PPxthJE9a8lXSFwtqMJRTGKOazJCdisuTpktQz+e/75EsSlsAWtse9Ree76JyTY7sh2rvKO7vSd9aKtSKzr68RESpg+LshCkpOZoRqxYQTWpGIbEH6gDXN3HBwnGVpTL0xXLm4BAVrbvb7x+XzYvXh6dPqC04wYSsJ9cvVg3QjJMN6R6sCg2wcN2TW/FISDPfewqSYpMmEjkfT8ShJRu9v0nw6ztMRGwO/meJCCTmX2Do/0XNBoqurAFlnhFr354/96HIAtWGByiiJCH9zXDGOJAqQlkcE5TBw2tRk5oxHAAWzhZL1oWMjlMNtJPS+WfGDh01JEjoLjroo76qHY9a72MHFPThAKp46b/pWutGCcts5wngBXrr5KdY1LKpWZTviIJfDtJa+VM+dGeSwYPjTEPEWSfAqKA3ceyHFcqN3nweWD0K1rvRFqSnIwwkcepd7F/g0hEte4qKshKpCR7PK6K1oh5FLGa8lHuJC6h1eGrIZAw3EYzQW4gfE71v4BYwIKp5wDQ5jFmxmqRHVoK29nOwjYms7l2DtUSOam333gWGnuNeWdfaEkXbRHV685b2MfXT+VGQtcHw0zjN/dZiLBIr0lqaXwwzjS2F+12X0PNIDv2tynf4m1z3yR8GeTP7n+q9zHWjmYAXN2vczrguvln8Y7NcQ4O7Sg9lUWOS2Ctjj8FUIhRoTJegptNPmW1B1xPY/Abg0PRFfBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=4970c926c349471050951933e40131eb"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=4970c926c349471050951933e40131eb"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4970c926c349471050951933e40131eb</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:21:30</sys_created_on>
+        <sys_id>89700d26c349471050951933e4013123</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Dots Employee Onboarding" source="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:21:30</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4970c926c349471050951933e40131eb</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:21:30</sys_created_on>
+        <sys_id>c5700d26c349471050951933e4013117</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Dots Employee Onboarding" source="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:21:30</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_4970c926c349471050951933e40131eb"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_4970c926c349471050951933e40131eb"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>882b915cba514bf2aaf36ae67175cb66</sys_id>
+        <latest_snapshot>4970c926c349471050951933e40131eb</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch1-03-23-2026_03-31-2026_1137.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=882b915cba514bf2aaf36ae67175cb66^sys_idNOT IN65700d26c349471050951933e40131b2"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"65700d26c349471050951933e40131b2","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>882b915cba514bf2aaf36ae67175cb66</plan_id>
+        <snapshot>4970c926c349471050951933e40131eb</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-27 05:21:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>65700d26c349471050951933e40131b2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:45:29</sys_updated_on>
+        <trigger display_value="">54f585a2c389471050951933e4013141</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=882b915cba514bf2aaf36ae67175cb66"/>
 </record_update>

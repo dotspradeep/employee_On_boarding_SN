@@ -1,16 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_application">
-  <sys_app_application action="INSERT_OR_UPDATE">
-    <sys_id>63acdbd7e51e4d6a8aa87dcdc56057d7</sys_id>
-    <sys_scope display_value="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_scope>
-    <sys_update_name>sys_app_application_63acdbd7e51e4d6a8aa87dcdc56057d7</sys_update_name>
-    <active>true</active>
-    <category/>
-    <description>Dots Employee Onboarding application navigation</description>
-    <device_type>browser</device_type>
-    <hint>Manage the employee onboarding process</hint>
-    <name/>
-    <order>100</order>
-    <roles/>
-    <title>Employee Onboarding</title>
-  </sys_app_application>
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category/>
+        <description>Dots Employee Onboarding application navigation</description>
+        <device_type>browser</device_type>
+        <hint>Manage the employee onboarding process</hint>
+        <name/>
+        <order>100</order>
+        <roles>snc_internal</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 14:15:50</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>63acdbd7e51e4d6a8aa87dcdc56057d7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Employee Onboarding Dots</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Dots Employee Onboarding" source="x_1812436_dots_e_0">180fa5d2c38dc31050951933e40131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Dots Employee Onboarding">180fa5d2c38dc31050951933e40131e2</sys_scope>
+        <sys_update_name>sys_app_application_63acdbd7e51e4d6a8aa87dcdc56057d7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-27 05:07:04</sys_updated_on>
+        <title>Employee Onboarding</title>
+        <view_name/>
+    </sys_app_application>
 </record_update>
